@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "baseImageUrl": "https://jbro0110-mabi.github.io/pixtap-guide/images/",
+  "languages": {
+    "en": {
+      "images": [],
+      "videos": [
+        { "step": "01", "title": "Initial Setup", "url": "https://youtube.com/shorts/gGlGLhByA9c" },
+        { "step": "02", "title": "Point Click & Drag (Unlimited Free)", "url": "https://youtube.com/shorts/csmt8VE-bxI" },
+        { "step": "03", "title": "Image Recognition (Smart Mode)", "url": "https://youtube.com/shorts/pR29eprXK6E" },
+        { "step": "04", "title": "Text Recognition (Smart Mode)", "url": "https://youtube.com/shorts/dbiYfwW34lo" },
+        { "step": "05", "title": "Advanced Settings & Groups", "url": "https://youtube.com/shorts/iIoh7ql1xtw" }
+      ]
+    },
+    "ko": {
+      "images": [],
+      "videos": [
+        { "step": "01", "title": "초기 권한 및 시작 방법", "url": "https://youtube.com/shorts/gGlGLhByA9c" },
+        { "step": "02", "title": "좌표 클릭 & 드래그 (무제한 무료)", "url": "https://youtube.com/shorts/csmt8VE-bxI" },
+        { "step": "03", "title": "이미지 인식 (스마트 자동화)", "url": "https://youtube.com/shorts/pR29eprXK6E" },
+        { "step": "04", "title": "텍스트 인식 (스마트 자동화)", "url": "https://youtube.com/shorts/dbiYfwW34lo" },
+        { "step": "05", "title": "고급 설정 & 그룹 관리", "url": "https://youtube.com/shorts/iIoh7ql1xtw" }
+      ]
+    }
+  }
+}
