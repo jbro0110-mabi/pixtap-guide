@@ -1,26 +1,33 @@
 {
-  "version": 1,
-  "baseImageUrl": "https://jbro0110-mabi.github.io/pixtap-guide/images/",
+  "version": 2,
+  "baseImageUrl": "https://jbro0110-mabi.github.io/pixtap-guide/",
   "languages": {
     "en": {
-      "images": [],
+      "images": ["en/help_step_1.jpg", "en/help_step_2.jpg", "en/help_step_3.jpg", "en/help_step_4.jpg", "en/help_step_5.jpg"],
       "videos": [
         { "step": "01", "title": "Initial Setup", "url": "https://youtube.com/shorts/gGlGLhByA9c" },
         { "step": "02", "title": "Point Click & Drag (Unlimited Free)", "url": "https://youtube.com/shorts/csmt8VE-bxI" },
-        { "step": "03", "title": "Image Recognition (Smart Mode)", "url": "https://youtube.com/shorts/pR29eprXK6E" },
+        { "step": "03", "title": "Image Recognition (Smart Mode)", "url": "https://youtube.com/shorts/1zRjudt_MDM?feature=share" },
         { "step": "04", "title": "Text Recognition (Smart Mode)", "url": "https://youtube.com/shorts/dbiYfwW34lo" },
         { "step": "05", "title": "Advanced Settings & Groups", "url": "https://youtube.com/shorts/iIoh7ql1xtw" }
       ]
     },
     "ko": {
-      "images": [],
+      "images": ["ko/help_step_1.jpg", "ko/help_step_2.jpg", "ko/help_step_3.jpg", "ko/help_step_4.jpg", "ko/help_step_5.jpg"],
       "videos": [
         { "step": "01", "title": "초기 권한 및 시작 방법", "url": "https://youtube.com/shorts/gGlGLhByA9c" },
         { "step": "02", "title": "좌표 클릭 & 드래그 (무제한 무료)", "url": "https://youtube.com/shorts/csmt8VE-bxI" },
-        { "step": "03", "title": "이미지 인식 (스마트 자동화)", "url": "https://youtube.com/shorts/pR29eprXK6E" },
+        { "step": "03", "title": "이미지 인식 (스마트 자동화)", "url": "https://youtube.com/shorts/1zRjudt_MDM?feature=share" },
         { "step": "04", "title": "텍스트 인식 (스마트 자동화)", "url": "https://youtube.com/shorts/dbiYfwW34lo" },
         { "step": "05", "title": "고급 설정 & 그룹 관리", "url": "https://youtube.com/shorts/iIoh7ql1xtw" }
       ]
-    }
+    },
+    "ja": { "images": ["ja/help_step_1.jpg", "ja/help_step_2.jpg", "ja/help_step_3.jpg", "ja/help_step_4.jpg", "ja/help_step_5.jpg"], "videos": [] },
+    "zh-TW": { "images": ["zh-TW/help_step_1.jpg", "zh-TW/help_step_2.jpg", "zh-TW/help_step_3.jpg", "zh-TW/help_step_4.jpg", "zh-TW/help_step_5.jpg"], "videos": [] },
+    "zh-CN": { "images": ["zh-CN/help_step_1.jpg", "zh-CN/help_step_2.jpg", "zh-CN/help_step_3.jpg", "zh-CN/help_step_4.jpg", "zh-CN/help_step_5.jpg"], "videos": [] },
+    "de": { "images": ["de/help_step_1.jpg", "de/help_step_2.jpg", "de/help_step_3.jpg", "de/help_step_4.jpg", "de/help_step_5.jpg"], "videos": [] },
+    "fr": { "images": ["fr/help_step_1.jpg", "fr/help_step_2.jpg", "fr/help_step_3.jpg", "fr/help_step_4.jpg", "fr/help_step_5.jpg"], "videos": [] },
+    "es": { "images": ["es/help_step_1.jpg", "es/help_step_2.jpg", "es/help_step_3.jpg", "es/help_step_4.jpg", "es/help_step_5.jpg"], "videos": [] },
+    "pt": { "images": ["pt/help_step_1.jpg", "pt/help_step_2.jpg", "pt/help_step_3.jpg", "pt/help_step_4.jpg", "pt/help_step_5.jpg"], "videos": [] }
   }
 }
